@@ -989,12 +989,6 @@
           "show": false
         },
         {
-          "group_by": true,
-          "label": "Étiquette",
-          "name": "Étiquette",
-          "show": false
-        },
-        {
           "group_by": false,
           "label": "MANUFACTURER",
           "name": "MANUFACTURER",

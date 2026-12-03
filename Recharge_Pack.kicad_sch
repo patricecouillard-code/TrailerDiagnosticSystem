@@ -2938,7 +2938,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Micro-Fit 3.0 verticale 1 × 6, pas 3,00 mm, contacts dorés 0,38 µm, ergot de polarisation, fonctionnement −40 à +105 °C"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Molex"
+			(at 137.16 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "43650-0616"
 			(at 137.16 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3247,6 +3269,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Infineon"
+			(at 40.64 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IRLZ44NPBF"
+			(at 40.64 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "883f0a83-c9bb-492a-84c0-af696c9f2778")
 		)
@@ -3434,6 +3478,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 147.32 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-330R"
+			(at 147.32 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a74e1c5e-4b81-4870-8457-29d99f6e715c")
 		)
@@ -3505,7 +3571,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Contrôleur de diode idéale (smart diode) à consommation nulle, VSSOP-8, AEC-Q100, fonctionnement −40 à +125 °C"
 			(at 96.52 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -3562,6 +3628,17 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "MPN" "LM74610QDGKRQ1"
+			(at 96.52 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "6"

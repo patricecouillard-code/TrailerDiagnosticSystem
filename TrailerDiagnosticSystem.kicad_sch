@@ -4343,6 +4343,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 214.63 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
+			(at 214.63 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "550682cc-5542-4903-b78c-dd6b79505de9")
 		)
@@ -4414,6 +4436,28 @@
 			)
 		)
 		(property "Description" "1kΩ, 1/2W Resistor"
+			(at 214.63 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 214.63 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
 			(at 214.63 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4585,6 +4629,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 222.25 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
+			(at 222.25 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af015e22-f021-445e-bf3f-88f2834a7cd4")
 		)
@@ -4733,7 +4799,29 @@
 				)
 			)
 		)
-		(property "Description" "rotary switch with 12 positions"
+		(property "Description" "Commutateur rotatif 1 pôle, 12 positions, non court-circuitant, contacts dorés, IP66/67, cosses à souder ; bouton moleté axe 6 mm"
+			(at 173.99 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Lorlin"
+			(at 173.99 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CKS1503"
 			(at 173.99 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4847,7 +4935,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Mega-Fit verticale 2 × 5, pas 5,70 mm, 23 A/contact"
 			(at 127 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -4866,6 +4954,28 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Fabricant" "Molex"
+			(at 127 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0768290010"
+			(at 127 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5054,6 +5164,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 209.55 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
+			(at 209.55 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e50ee3e0-5881-4af0-999a-9b9da0ae5e82")
 		)
@@ -5136,6 +5268,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 214.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
+			(at 214.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92dc9068-0fbd-437d-8f45-90778fe7c580")
 		)
@@ -5208,6 +5362,28 @@
 			)
 		)
 		(property "Description" "1kΩ, 1/2W Resistor"
+			(at 222.25 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 222.25 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
 			(at 222.25 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5379,6 +5555,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 222.25 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
+			(at 222.25 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "678ad515-3757-4463-881c-42e5224d4603")
 		)
@@ -5450,6 +5648,28 @@
 			)
 		)
 		(property "Description" "1kΩ, 1/2W Resistor"
+			(at 214.63 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 214.63 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
 			(at 214.63 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5542,6 +5762,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 209.55 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
+			(at 209.55 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1887b53e-17d7-46c5-906a-44540b2bae00")
 		)
@@ -5612,7 +5854,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Mega-Fit verticale 2 × 5, pas 5,70 mm, 23 A/contact"
 			(at 127 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -5631,6 +5873,28 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Fabricant" "Molex"
+			(at 127 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0768290010"
+			(at 127 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -5808,7 +6072,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x13, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Ecomate VEHICLE (mâle) : 12 + PE, baïonnette ¼ tour, IP65 branchée, 3 contacts 21 A + 9 contacts 11 A, fonctionnement −40 à +125 °C"
+			(at 185.42 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Amphenol"
+			(at 185.42 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C016 10C012 000 2"
 			(at 185.42 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -6002,7 +6288,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x13, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Ecomate TRAILER (femelle, joint monté) : 12 + PE, baïonnette ¼ tour, IP65 branchée, 3 contacts 21 A + 9 contacts 11 A, fonctionnement −40 à +125 °C"
+			(at 185.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Amphenol"
+			(at 185.42 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C016 10G012 000 2"
 			(at 185.42 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -6355,6 +6663,28 @@
 			)
 		)
 		(property "Description" "1kΩ, 1/2W Resistor"
+			(at 209.55 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 209.55 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-50FTE52-1K"
 			(at 209.55 49.53 0)
 			(hide yes)
 			(show_name no)

@@ -18446,6 +18446,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 331.47 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-10K"
+			(at 331.47 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "01138eee-a495-46e1-b292-6645be6d2599")
 		)
@@ -18516,7 +18538,7 @@
 				)
 			)
 		)
-		(property "Description" "Prise de batterie externe IP67 à bride (Deutsch DT04 préféré) + capuchon"
+		(property "Description" "Prise de batterie externe Weipu SP2112/P2-1C (Digi-Key 5040-SP2112/P2-1C(U)-ND) : 2 broches, 30 A par contact, IP68 branché, fonctionnement −40 à +85 °C, M21 × 1, trou Ø21 avec méplat 19,8 mm (variante à bride SP2113/P2 si paroi > 3 mm) ; capuchon"
 			(at 31.75 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -18529,6 +18551,28 @@
 		)
 		(property "Etiquette" "GX16-2 (12v. Externe)"
 			(at 31.75 17.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Weipu"
+			(at 31.75 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SP2112/P2-1C"
+			(at 31.75 27.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18983,6 +19027,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 39.37 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-10K"
+			(at 39.37 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "39266137-21d5-4c54-8601-c4a330c16a8a")
 		)
@@ -19053,6 +19119,28 @@
 			)
 		)
 		(property "Description" "100kΩ, 1/4W Resistor"
+			(at 321.31 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 321.31 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-100K"
 			(at 321.31 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -19335,6 +19423,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "onsemi"
+			(at 382.27 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7000"
+			(at 382.27 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "9a27dce2-c068-439e-b934-1c686f545d4c")
 		)
@@ -19495,6 +19605,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 20.32 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-3K9"
+			(at 20.32 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b6eb26c3-d3d2-4634-a78a-5c1ecdf1bc00")
 		)
@@ -19565,6 +19697,28 @@
 			)
 		)
 		(property "Description" "Quad Differential Comparators, SOIC-14/TSSOP-14"
+			(at 358.14 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Texas Instruments"
+			(at 358.14 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM2901N"
 			(at 358.14 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -19884,6 +20038,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Texas Instruments"
+			(at 54.61 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM3914N-1/NOPB"
+			(at 54.61 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "9c282dbd-324c-4eff-a913-66e5e94e7ec0")
 		)
@@ -20004,6 +20180,28 @@
 			)
 		)
 		(property "Description" "Quad Differential Comparators, SOIC-14/TSSOP-14"
+			(at 360.68 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Texas Instruments"
+			(at 360.68 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM2901N"
 			(at 360.68 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -20361,6 +20559,28 @@
 			)
 		)
 		(property "Description" "1MΩ, 1/4W Resistor"
+			(at 375.92 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 375.92 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-1M"
 			(at 375.92 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -21087,6 +21307,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "onsemi"
+			(at 379.73 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7000"
+			(at 379.73 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aaf3280e-f721-41f1-85fb-de7f745752cc")
 		)
@@ -21171,6 +21413,28 @@
 			)
 		)
 		(property "Fonction" "Pull-up du drain de Q206"
+			(at 389.89 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 389.89 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-4K7"
 			(at 389.89 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -21483,6 +21747,28 @@
 			)
 		)
 		(property "Description" "TO-220 5V 1A 3-terminal voltage regulator, Alternate KiCad Library"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "onsemi"
+			(at 45.72 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MC7805BTG"
 			(at 45.72 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -21893,7 +22179,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Micro-Fit 3.0 verticale 1 × 2, pas 3,00 mm, contacts dorés 0,38 µm, ergot de polarisation, fonctionnement −40 à +105 °C"
+			(at 161.29 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Molex"
+			(at 161.29 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "43650-0216"
 			(at 161.29 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -21976,6 +22284,28 @@
 			)
 		)
 		(property "Description" "TO-220 N-MOSFET enchancement mode transistor, 55V, 47A, 110W, Alternate KiCAD Library"
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Infineon"
+			(at 170.18 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "IRLZ44NPBF"
 			(at 170.18 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -22426,6 +22756,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 219.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-10K"
+			(at 219.71 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e9ca1551-dc01-4872-927c-88bb7db7a2c8")
 		)
@@ -22774,6 +23126,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Littelfuse"
+			(at 165.1 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1.5KE20A"
+			(at 165.1 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d263fcc4-d751-4b10-b428-43aa189b4538")
 		)
@@ -22845,6 +23219,28 @@
 			)
 		)
 		(property "Description" "4.7kΩ, 1/4W Resistor"
+			(at 375.92 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 375.92 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-4K7"
 			(at 375.92 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -23329,6 +23725,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 264.16 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-100K"
+			(at 264.16 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "68f530a9-69f4-4383-b34d-ebe1360eb81b")
 		)
@@ -23574,6 +23992,28 @@
 			(effects
 				(font
 					(size 0.762 0.762)
+				)
+			)
+		)
+		(property "Fabricant" "onsemi"
+			(at 274.32 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7000"
+			(at 274.32 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -23914,6 +24354,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "onsemi"
+			(at 330.2 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7000"
+			(at 330.2 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4be859dc-886c-4aaa-9978-65d62367ccf3")
 		)
@@ -24100,7 +24562,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Micro-Fit 3.0 verticale 1 × 5, pas 3,00 mm, contacts dorés 0,38 µm, ergot de polarisation, fonctionnement −40 à +105 °C"
+			(at 255.27 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Molex"
+			(at 255.27 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "43650-0516"
 			(at 255.27 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -25028,6 +25512,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Texas Instruments"
+			(at 358.14 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM2901N"
+			(at 358.14 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "600ce896-b765-4aea-8290-e04c6217028b")
 		)
@@ -25135,6 +25641,28 @@
 			)
 		)
 		(property "Description" "2.2kΩ, 1/4W Resistor"
+			(at 236.22 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 236.22 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-2K2"
 			(at 236.22 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -25671,6 +26199,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 219.71 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-1K"
+			(at 219.71 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d707ae0a-563b-46a4-922f-0923f76f4135")
 		)
@@ -25764,6 +26314,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "onsemi"
+			(at 321.31 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N3906BU"
+			(at 321.31 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "a5dbfa3d-e60c-4bb3-b5d2-b0e13fd5defe")
 		)
@@ -25837,6 +26409,28 @@
 			)
 		)
 		(property "Description" "Quad Differential Comparators, SOIC-14/TSSOP-14"
+			(at 358.14 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Texas Instruments"
+			(at 358.14 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM2901N"
 			(at 358.14 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -25954,7 +26548,7 @@
 				)
 			)
 		)
-		(property "Description" "Shunt resistor with Kelvin connections"
+		(property "Description" "Shunt 50 A / 75 mV fourni avec le module voltmètre / ampèremètre (DROK 50 A ou équivalent), boulonné hors carte, connexions Kelvin"
 			(at 190.5 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -26641,7 +27235,7 @@
 				)
 			)
 		)
-		(property "Description" "Switch, dual pole double throw, separate symbols"
+		(property "Description" "Interrupteur à levier DPDT ON-OFF-ON, 25 A à 12 V CC, montage panneau 15/32-32 ; capuchon caoutchouc + joint torique"
 			(at 41.91 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -26654,6 +27248,28 @@
 		)
 		(property "Etiquette" "Source Selection"
 			(at 41.91 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Cole Hersee"
+			(at 41.91 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5592"
+			(at 41.91 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27360,7 +27976,7 @@
 				)
 			)
 		)
-		(property "Description" "Switch, dual pole double throw, separate symbols"
+		(property "Description" "Interrupteur à levier DPDT ON-OFF-ON, 25 A à 12 V CC, montage panneau 15/32-32 ; capuchon caoutchouc + joint torique"
 			(at 41.91 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -27372,6 +27988,28 @@
 			)
 		)
 		(property "Etiquette" "Source Selection"
+			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Cole Hersee"
+			(at 41.91 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "5592"
 			(at 41.91 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -27486,6 +28124,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 316.23 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-100K"
+			(at 316.23 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9fa3b13b-70f5-4304-a3d3-85482d79a27c")
 		)
@@ -27555,7 +28215,29 @@
 				)
 			)
 		)
-		(property "Description" "68Ω, 5W Resistor"
+		(property "Description" "Résistance bobinée 68 Ω ±5 %, 5 W, axiale 25 × 8,5 mm, fonctionnement −55 à +155 °C"
+			(at 44.45 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "TE Connectivity"
+			(at 44.45 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EP5W68RJ"
 			(at 44.45 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -27636,6 +28318,28 @@
 			)
 		)
 		(property "Description" "1.5kΩ, 1/4W Resistor"
+			(at 31.75 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 31.75 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-1K5"
 			(at 31.75 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -27727,6 +28431,28 @@
 			)
 		)
 		(property "Fonction" "Q_Bus_Sense (Base)"
+			(at 308.61 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 308.61 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-4K7"
 			(at 308.61 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -27896,6 +28622,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "onsemi"
+			(at 373.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N4148"
+			(at 373.38 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dda3041b-cbe1-4a8c-a16e-23b9a8fb0392")
 		)
@@ -27966,6 +28714,28 @@
 			)
 		)
 		(property "Description" "Quad Differential Comparators, SOIC-14/TSSOP-14"
+			(at 358.14 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Texas Instruments"
+			(at 358.14 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LM2901N"
 			(at 358.14 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -28083,7 +28853,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Contrôleur de diode idéale (smart diode) à consommation nulle, VSSOP-8, AEC-Q100, fonctionnement −40 à +125 °C"
 			(at 130.81 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -28140,6 +28910,17 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "MPN" "LM74610QDGKRQ1"
+			(at 130.81 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "6"
@@ -28592,6 +29373,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "onsemi"
+			(at 219.71 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N5242B"
+			(at 219.71 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84c9fc5f-b973-4cd9-b5ec-76e33e18b6ed")
 		)
@@ -28683,6 +29486,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 342.9 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-4K7"
+			(at 342.9 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4ea97b7c-4f3b-4538-90be-7122cc7e509a")
 		)
@@ -28753,6 +29578,28 @@
 			)
 		)
 		(property "Description" "18kΩ, 1/4W Resistor"
+			(at 46.99 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 46.99 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-18K"
 			(at 46.99 148.59 0)
 			(hide yes)
 			(show_name no)
