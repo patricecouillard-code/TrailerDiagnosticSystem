@@ -6652,7 +6652,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Molex Micro-Fit 3.0 1×05 verticale traversante, contacts dorés, 5 A par contact, −40 à +105 °C"
 			(at 67.31 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6674,7 +6674,7 @@
 				)
 			)
 		)
-		(property "MPN" "43650-0515"
+		(property "MPN" "43650-0516"
 			(at 67.31 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7035,7 +7035,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Molex Micro-Fit 3.0 1×06 verticale traversante, contacts dorés, 5 A par contact, −40 à +105 °C"
 			(at 67.31 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7057,7 +7057,7 @@
 				)
 			)
 		)
-		(property "MPN" "43650-0615"
+		(property "MPN" "43650-0616"
 			(at 67.31 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -7889,7 +7889,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Embase Molex Micro-Fit 3.0 1×03 verticale traversante, contacts dorés, 5 A par contact, −40 à +105 °C"
 			(at 67.31 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -7911,7 +7911,7 @@
 				)
 			)
 		)
-		(property "MPN" "43650-0315"
+		(property "MPN" "43650-0316"
 			(at 67.31 85.09 0)
 			(hide yes)
 			(show_name no)

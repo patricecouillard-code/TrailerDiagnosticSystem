@@ -3495,6 +3495,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 203.2 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-820R"
+			(at 203.2 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f074b9ed-d219-442e-b4e0-cf0600e4dccf")
 		)
@@ -3564,6 +3586,28 @@
 			)
 		)
 		(property "Description" "Résistance couche métallique 1 % ¼ W — voyant ambre (teinte à régler au banc)"
+			(at 203.2 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 203.2 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-1K2"
 			(at 203.2 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3653,6 +3697,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 203.2 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-820R"
+			(at 203.2 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db4bee52-8152-4b0c-b351-3b683aa5edee")
 		)
@@ -3732,6 +3798,28 @@
 				)
 			)
 		)
+		(property "Fabricant" "Yageo"
+			(at 203.2 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-1K2"
+			(at 203.2 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7ec83fc9-1687-461f-8b6c-a755bc3ae677")
 		)
@@ -3801,6 +3889,28 @@
 			)
 		)
 		(property "Description" "Résistance couche métallique 1 % ¼ W — voyant ambre (teinte à régler au banc)"
+			(at 203.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Yageo"
+			(at 203.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MFR-25FBF52-270R"
 			(at 203.2 160.02 0)
 			(hide yes)
 			(show_name no)
