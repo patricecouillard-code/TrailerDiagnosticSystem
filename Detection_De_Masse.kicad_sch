@@ -5,7 +5,7 @@
 	(uuid "8001b715-6c58-45fa-a6df-f20583d3aeb0")
 	(paper "A4")
 	(lib_symbols
-		(symbol "3296W-1-103LF:3296W1103LF"
+		(symbol "3296W1103LF:3296W1103LF"
 			(pin_names
 				(offset 1.016)
 			)
@@ -3711,7 +3711,7 @@
 		)
 	)
 	(symbol
-		(lib_id "3296W-1-103LF:3296W1103LF")
+		(lib_id "3296W1103LF:3296W1103LF")
 		(at 99.06 74.93 0)
 		(unit 1)
 		(body_style 1)

@@ -456,7 +456,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "3296W-1-103LF:3296W1103LF"
+		(symbol "3296W1103LF:3296W1103LF"
 			(pin_names
 				(offset 1.016)
 			)
@@ -18527,7 +18527,7 @@
 				)
 			)
 		)
-		(property "Étiquette" "GX16-2 (12v. Externe)"
+		(property "Etiquette" "GX16-2 (12v. Externe)"
 			(at 31.75 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23026,7 +23026,7 @@
 		)
 	)
 	(symbol
-		(lib_id "3296W-1-103LF:3296W1103LF")
+		(lib_id "3296W1103LF:3296W1103LF")
 		(at 320.04 60.96 0)
 		(unit 1)
 		(body_style 1)
@@ -23985,7 +23985,7 @@
 				)
 			)
 		)
-		(property "Description" "Fusible ATO (ATOF 287) 25 A 32 V ; porte-fusible en ligne IP67 FHAC0003ZXJB (25 A, 14 AWG)"
+		(property "Description" "Fusible céramique 3AB rapide 6,3 × 32 mm (1/4 × 1-1/4 po), 25 A, 250 V c.a. / 125 V c.c., coupure 400 A à 125 V c.c. / 1000 A à 75 V c.c., fonctionnement −55 à +125 °C ; porte-fusible de panneau Schurter FUS 0031.9163 (IP67, cosses à souder, fonctionnement −40 à +85 °C)"
 			(at 156.21 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -24007,7 +24007,18 @@
 				)
 			)
 		)
-		(property "MPN" "0287025.PXCN"
+		(property "MPN" "0314025.MXP"
+			(at 156.21 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Porte-fusible" "Schurter 0031.9163"
 			(at 156.21 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -26312,7 +26323,7 @@
 				)
 			)
 		)
-		(property "Étiquette" "Source Externe (GX16-2)"
+		(property "Etiquette" "Source Externe (GX16-2)"
 			(at 110.744 14.986 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26641,7 +26652,7 @@
 				)
 			)
 		)
-		(property "Étiquette" "Source Selection"
+		(property "Etiquette" "Source Selection"
 			(at 41.91 60.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27360,7 +27371,7 @@
 				)
 			)
 		)
-		(property "Étiquette" "Source Selection"
+		(property "Etiquette" "Source Selection"
 			(at 41.91 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -28219,7 +28230,7 @@
 				)
 			)
 		)
-		(property "Description" "Fusible ATO (ATOF 287) 15 A 32 V, −40 à +105 °C ; porte-fusible en ligne IP67 FHAC0001ZXJ (20 A, 16 AWG)"
+		(property "Description" "Fusible céramique 3AB rapide 6,3 × 32 mm (1/4 × 1-1/4 po), 15 A, 250 V c.a. / 125 V c.c., fonctionnement −55 à +125 °C ; porte-fusible de panneau Schurter FUS 0031.9163 (IP67, cosses à souder, fonctionnement −40 à +85 °C)"
 			(at 55.88 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -28241,7 +28252,18 @@
 				)
 			)
 		)
-		(property "MPN" "0287015.PXCN"
+		(property "MPN" "0314015.MXP"
+			(at 55.88 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Porte-fusible" "Schurter 0031.9163"
 			(at 55.88 26.67 0)
 			(hide yes)
 			(show_name no)

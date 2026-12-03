@@ -914,7 +914,7 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
-          "show": false
+          "show": true
         },
         {
           "group_by": true,
@@ -938,7 +938,7 @@
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": false
+          "show": true
         },
         {
           "group_by": true,
@@ -959,7 +959,7 @@
           "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "PARTREV",
           "name": "PARTREV",
           "show": false
@@ -989,7 +989,7 @@
           "show": false
         },
         {
-          "group_by": false,
+          "group_by": true,
           "label": "Étiquette",
           "name": "Étiquette",
           "show": false
@@ -998,7 +998,7 @@
           "group_by": false,
           "label": "MANUFACTURER",
           "name": "MANUFACTURER",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -1040,7 +1040,7 @@
           "group_by": false,
           "label": "MP",
           "name": "MP",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -1058,7 +1058,7 @@
           "group_by": false,
           "label": "MF",
           "name": "MF",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -1094,10 +1094,22 @@
           "group_by": false,
           "label": "MPN",
           "name": "MPN",
-          "show": false
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Porte-fusible",
+          "name": "Porte-fusible",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Fabricant",
+          "name": "Fabricant",
+          "show": true
         }
       ],
-      "filter_string": "r295",
+      "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",

@@ -3288,7 +3288,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "EN3P2MX"
+		(property "Value" "L721AU"
 			(at 86.36 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3321,7 +3321,29 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(property "Description" "Jack d'alimentation 2,1 mm de panneau, long canon, cosses à souder (Switchcraft L721AU, série 721A : 30 V c.c., 5 A, fonctionnement −40 à +65 °C) ; patte 1 = CENTER PIN (+, Recharge_Pos), patte 2 = SLEEVE (−, Batt_Neg), cosse SLEEVE SHUNT non branchée ; chargeur à centre positif obligatoire"
+			(at 88.9 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Switchcraft"
+			(at 88.9 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "L721AU"
 			(at 88.9 36.83 0)
 			(hide yes)
 			(show_name no)
