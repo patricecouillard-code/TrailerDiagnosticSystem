@@ -4382,7 +4382,7 @@
 				)
 			)
 		)
-		(property "Value" "12Ω 50W"
+		(property "Value" "12Ω 100W"
 			(at 95.25 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4414,7 +4414,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de test AUX bobinée, boîtier aluminium, 12 Ω ±5 % 50 W"
+		(property "Description" "Résistance de test AUX (mode TRAILER), film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 12 Ω ±1 %, 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 95.25 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4425,7 +4425,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 95.25 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4436,7 +4436,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA5012RJ"
+		(property "MPN" "MP9100-12.0-1%"
 			(at 95.25 99.06 0)
 			(hide yes)
 			(show_name no)

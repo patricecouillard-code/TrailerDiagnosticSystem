@@ -37966,7 +37966,7 @@
 				)
 			)
 		)
-		(property "Value" "12Ω 25W"
+		(property "Value" "12Ω 100W"
 			(at 1.75 5.62 0)
 			(layer "F.Fab")
 			(uuid "4402194b-9742-44a5-9247-dfb85a8c4534")
@@ -37988,7 +37988,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de charge bobinée, boîtier aluminium, 12 Ω ±5 % 25 W, −55 à +200 °C, sur la plaque"
+		(property "Description" "Résistance de charge VEHICLE, film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 12 Ω ±1 %, 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -38011,7 +38011,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -38024,7 +38024,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA2512RJ"
+		(property "MPN" "MP9100-12.0-1%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47086,7 +47086,7 @@
 				)
 			)
 		)
-		(property "Value" "12Ω 25W"
+		(property "Value" "12Ω 100W"
 			(at 1.75 5.62 0)
 			(layer "F.Fab")
 			(uuid "baff323c-e364-445b-a106-5333e3bc7d79")
@@ -47108,7 +47108,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de charge bobinée, boîtier aluminium, 12 Ω ±5 % 25 W, −55 à +200 °C, sur la plaque"
+		(property "Description" "Résistance de charge VEHICLE, film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 12 Ω ±1 %, 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -47131,7 +47131,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -47144,7 +47144,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA2512RJ"
+		(property "MPN" "MP9100-12.0-1%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62603,7 +62603,7 @@
 				)
 			)
 		)
-		(property "Value" "12Ω 25W"
+		(property "Value" "12Ω 100W"
 			(at 1.75 5.62 0)
 			(layer "F.Fab")
 			(uuid "5519d2b7-e632-4825-9ea1-0a2ccf00efd8")
@@ -62625,7 +62625,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de charge bobinée, boîtier aluminium, 12 Ω ±5 % 25 W, −55 à +200 °C, sur la plaque"
+		(property "Description" "Résistance de charge VEHICLE, film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 12 Ω ±1 %, 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -62648,7 +62648,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -62661,7 +62661,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA2512RJ"
+		(property "MPN" "MP9100-12.0-1%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -99337,7 +99337,7 @@
 				)
 			)
 		)
-		(property "Value" "12Ω 50W"
+		(property "Value" "12Ω 100W"
 			(at 1.75 5.62 0)
 			(layer "F.Fab")
 			(uuid "a6ba2ee5-fed4-4eab-89f2-f97fa2e9d9c8")
@@ -99359,7 +99359,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de test AUX bobinée, boîtier aluminium, 12 Ω ±5 % 50 W"
+		(property "Description" "Résistance de test AUX (mode TRAILER), film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 12 Ω ±1 %, 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -99382,7 +99382,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -99395,7 +99395,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA5012RJ"
+		(property "MPN" "MP9100-12.0-1%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -121864,7 +121864,7 @@
 				)
 			)
 		)
-		(property "Value" "12Ω 25W"
+		(property "Value" "12Ω 100W"
 			(at 1.75 5.62 0)
 			(layer "F.Fab")
 			(uuid "5cb1f859-45d6-44a7-9186-33891bcebfa2")
@@ -121886,7 +121886,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de charge bobinée, boîtier aluminium, 12 Ω ±5 % 25 W, −55 à +200 °C, sur la plaque"
+		(property "Description" "Résistance de charge VEHICLE, film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 12 Ω ±1 %, 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -121909,7 +121909,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -121922,7 +121922,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA2512RJ"
+		(property "MPN" "MP9100-12.0-1%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -136768,7 +136768,7 @@
 				)
 			)
 		)
-		(property "Value" "12Ω 25W"
+		(property "Value" "12Ω 100W"
 			(at 1.75 5.62 0)
 			(layer "F.Fab")
 			(uuid "493fbe86-d287-4ba2-80a5-a58ff6476667")
@@ -136790,7 +136790,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de charge bobinée, boîtier aluminium, 12 Ω ±5 % 25 W, −55 à +200 °C, sur la plaque"
+		(property "Description" "Résistance de charge VEHICLE, film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 12 Ω ±1 %, 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -136813,7 +136813,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -136826,7 +136826,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA2512RJ"
+		(property "MPN" "MP9100-12.0-1%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -195937,7 +195937,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7Ω 50W"
+		(property "Value" "5Ω 100W"
 			(at 1.75 5.62 0)
 			(layer "F.Fab")
 			(uuid "835056e5-4f2a-4f55-b333-38fdca278d55")
@@ -195959,7 +195959,7 @@
 				)
 			)
 		)
-		(property "Description" "Résistance de charge AUX bobinée, boîtier aluminium, 4,7 Ω ±5 % 50 W, −55 à +200 °C"
+		(property "Description" "Résistance de charge AUX (frein électrique, mode VEHICLE), film épais Caddock Kool-Pak TO-247 (boîtier céramique isolé), 5 Ω ±1 % (remplace 4,7 Ω, introuvable en MP9100), 100 W à 25 °C de boîtier (nulle à 175 °C), −55 à +175 °C ; vissée à plat sur la paroi arrière (dissipateur), pâte thermique, isolant derrière les pattes ; reliée au bornier par fil silicone/PTFE 200 °C"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -195982,7 +195982,7 @@
 				)
 			)
 		)
-		(property "Fabricant" "TE Connectivity (CGS)"
+		(property "Fabricant" "Caddock"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -195995,7 +195995,7 @@
 				)
 			)
 		)
-		(property "MPN" "HSA504R7J"
+		(property "MPN" "MP9100-5.00-1%"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

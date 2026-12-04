@@ -3365,7 +3365,7 @@
 				)
 			)
 		)
-		(property "Description" "Jack d'alimentation 2,1 mm de panneau, long canon, cosses à souder (Switchcraft L721AU, série 721A : 30 V c.c., 5 A, fonctionnement −40 à +65 °C) ; patte 1 = CENTER PIN (+, Recharge_Pos), patte 2 = SLEEVE (−, Batt_Neg), cosse SLEEVE SHUNT non branchée ; chargeur à centre positif obligatoire"
+		(property "Description" "Jack d'alimentation 2,1 mm de panneau, long canon, cosses à souder (Switchcraft L721AU, dessin Switchcraft rév. A : étanche débranchée IP68, 5 A / 24 V c.c., fonctionnement −55 à +85 °C) ; patte 1 = CENTER PIN (+, Recharge_Pos), patte 2 = SLEEVE (−, Batt_Neg), cosse SLEEVE SHUNT non branchée ; chargeur à centre positif obligatoire"
 			(at 88.9 36.83 0)
 			(hide yes)
 			(show_name no)
