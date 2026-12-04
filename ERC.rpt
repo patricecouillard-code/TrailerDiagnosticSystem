@@ -1,9 +1,13 @@
-ERC report (2026-11-02T06:29:25, Encoding UTF8)
+ERC report (2026-12-04T11:51:38, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
 
 ***** Sheet /Alimentation/
+
+***** Sheet /Alimentation/Limite_Pack_Int/
+
+***** Sheet /Alimentation/Recharge_Pack/
 
 ***** Sheet /Mode_Coherence/
 
@@ -59,11 +63,7 @@ Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /Alarmes_Buzzer/
 
-***** Sheet /Alimentation/Limite_Pack_Int/
-
 ***** Sheet /Connecteurs_Facade/
-
-***** Sheet /Alimentation/Recharge_Pack/
 
  ** ERC messages: 0  Errors 0  Warnings 0
 

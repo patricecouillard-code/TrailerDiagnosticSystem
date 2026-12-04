@@ -1,427 +1,591 @@
 Info: Processing symbol 'BZ3101:Buzzer_Beeper:Buzzer_12x9.5RM7.6'.
+Info: Processing symbol 'C3301:FG24X7R1H225KRT06:CAPRB500W50L450T300H550'.
+Info: Processing symbol 'D301:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D924:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D1101:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D1324:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D1724:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D2124:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D2524:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D2701:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D2924:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D3101:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D3102:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'C3302:SR205C104KAR:CAPRR254W50L508T317H508'.
+Info: Processing symbol 'D3103:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'D3104:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
 Info: Processing symbol 'J3201:Connector_IDC:IDC-Header_2x13_P2.54mm_Latch_Vertical'.
-Info: Processing symbol 'D2924:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D3104:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D301:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'J3402:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
-Info: Processing symbol 'D2701:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D2524:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D201:OSX10201-GYR1:DIP760W45P254L2550H815Q20B'.
-Info: Processing symbol 'D1101:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'J3401:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
-Info: Processing symbol 'J3303:Connector_Molex:Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical'.
-Info: Processing symbol 'D2124:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D3103:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D3101:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D1724:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D924:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'J3302:Connector_Molex:Molex_Micro-Fit_3.0_43650-0515_1x05_P3.00mm_Vertical'.
-Info: Processing symbol 'J3203:Connector_IDC:IDC-Header_2x17_P2.54mm_Latch_Vertical'.
-Info: Processing symbol 'D203:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'J3403:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
-Info: Processing symbol 'D3102:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'D1324:LED_THT:LED_D5.0mm-4_RGB'.
-Info: Processing symbol 'J3301:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
-Info: Processing symbol 'J3202:Connector_IDC:IDC-Header_2x07_P2.54mm_Latch_Vertical'.
 Info: Processing symbol 'J3404:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
 Info: Processing symbol 'J3405:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
 Info: Processing symbol 'J3406:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
+Info: Processing symbol 'R3301:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3311:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3309:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3307:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'C3303:SR205C104KAR:CAPRR254W50L508T317H508'.
+Info: Processing symbol 'R3316:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3313:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3312:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3308:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3314:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3315:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3304:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3303:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3305:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3302:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'C3304:SR205C104KAR:CAPRR254W50L508T317H508'.
+Info: Processing symbol 'R3310:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3306:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'J3202:Connector_IDC:IDC-Header_2x07_P2.54mm_Latch_Vertical'.
+Info: Processing symbol 'J3203:Connector_IDC:IDC-Header_2x17_P2.54mm_Latch_Vertical'.
+Info: Processing symbol 'J3301:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
+Info: Processing symbol 'J3302:Connector_Molex:Molex_Micro-Fit_3.0_43650-0515_1x05_P3.00mm_Vertical'.
+Info: Processing symbol 'J3303:Connector_Molex:Molex_Micro-Fit_3.0_43650-0615_1x06_P3.00mm_Vertical'.
+Info: Processing symbol 'J3401:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
+Info: Processing symbol 'J3402:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
+Info: Processing symbol 'J3403:Connector_Molex:Molex_Micro-Fit_3.0_43650-0315_1x03_P3.00mm_Vertical'.
+Info: Processing symbol 'D201:OSX10201-GYR1:DIP760W45P254L2550H815Q20B'.
+Info: Processing symbol 'D203:LED_THT:LED_D5.0mm-4_RGB_Staggered_Pins'.
+Info: Processing symbol 'R3317:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3318:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3319:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3320:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3321:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3322:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3323:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3324:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3325:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3326:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3327:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3328:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3329:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3330:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3331:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R3332:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
 Info: Processing symbol 'R3501:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
 Info: Processing symbol 'R3502:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
 Info: Processing symbol 'R3503:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
 Info: Processing symbol 'R3504:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
 Info: Processing symbol 'R3505:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
-Updated D201 fields.
-Add net /Top_Zone/Facade_VLed_Jauge.
-Reconnected D201 pin 3 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Add net /Top_Zone/Facade_Jauge_10.
-Reconnected D201 pin 20 from /Top_Zone/D25.20 to /Top_Zone/Facade_Jauge_10.
-Reconnected D201 pin 10 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Add net /Top_Zone/Facade_Jauge_1.
-Reconnected D201 pin 11 from /Top_Zone/D25.11 to /Top_Zone/Facade_Jauge_1.
-Add net /Top_Zone/Facade_Jauge_3.
-Reconnected D201 pin 13 from /Top_Zone/D25.13 to /Top_Zone/Facade_Jauge_3.
-Add net /Top_Zone/Facade_Jauge_5.
-Reconnected D201 pin 15 from /Top_Zone/D25.15 to /Top_Zone/Facade_Jauge_5.
-Reconnected D201 pin 5 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Reconnected D201 pin 4 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Reconnected D201 pin 8 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Reconnected D201 pin 7 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Add net /Top_Zone/Facade_Jauge_7.
-Reconnected D201 pin 17 from /Top_Zone/D25.17 to /Top_Zone/Facade_Jauge_7.
-Reconnected D201 pin 6 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Add net /Top_Zone/Facade_Jauge_6.
-Reconnected D201 pin 16 from /Top_Zone/D25.16 to /Top_Zone/Facade_Jauge_6.
-Reconnected D201 pin 1 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Add net /Top_Zone/Facade_Jauge_9.
-Reconnected D201 pin 19 from /Top_Zone/D25.19 to /Top_Zone/Facade_Jauge_9.
-Add net /Top_Zone/Facade_Jauge_2.
-Reconnected D201 pin 12 from /Top_Zone/D25.12 to /Top_Zone/Facade_Jauge_2.
-Add net /Top_Zone/Facade_Jauge_8.
-Reconnected D201 pin 18 from /Top_Zone/D25.18 to /Top_Zone/Facade_Jauge_8.
-Add net /Top_Zone/Facade_Jauge_4.
-Reconnected D201 pin 14 from /Top_Zone/D25.14 to /Top_Zone/Facade_Jauge_4.
-Reconnected D201 pin 2 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Reconnected D201 pin 9 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Changed D152 reference designator to D203.
-Changed D203 value from Rouge 5mm to RGB 5mm CA (rouge).
-Updated D203 fields.
-Add net /Bottom_Zone/Facade_DEL_Inversion.
-Reconnected D203 pin 1 from /Bottom_Zone/D152.1K to /Bottom_Zone/Facade_DEL_Inversion.
-Updated D203 unit metadata.
-Added D203 'Do not place' fabrication attribute.
-Changed LED2 reference designator to D301.
-Changed D301 value from Ambre 5mm to RGB 5mm CA (ambre).
-Updated D301 fields.
-Add net /Bottom_Zone/Facade_DEL_Batt_Ext.
-Reconnected D301 pin 2 from /Bottom_Zone/LED2.1A to /Bottom_Zone/Facade_DEL_Batt_Ext.
-Add net /Bottom_Zone/Batt_Ext_Rouge.
-Reconnected D301 pin 1 from GND to /Bottom_Zone/Batt_Ext_Rouge.
-Updated D301 unit metadata.
-Added D301 'Do not place' fabrication attribute.
-Changed D26 reference designator to D924.
-Changed D924 value from RGB 5mm to RGB 5mm CA.
-Updated D924 fields.
-Reconnected D924 pin 2 from /Center_Zone/D26.2_RK to /Center_Zone/V_Ref.
-Add net /Center_Zone/Facade_Tail_B.
-Reconnected D924 pin 3 from /Center_Zone/D26.3_GK to /Center_Zone/Facade_Tail_B.
-Add net /Center_Zone/Facade_Tail_G.
-Reconnected D924 pin 4 from /Center_Zone/D26.4_BK to /Center_Zone/Facade_Tail_G.
-Add net /Center_Zone/Facade_Tail_R.
-Reconnected D924 pin 1 from /Center_Zone/V_Ref to /Center_Zone/Facade_Tail_R.
-Updated D924 unit metadata.
-Changed D147 reference designator to D1101.
-Changed D1101 value from Ambre 5mm to RGB 5mm CA (ambre).
-Updated D1101 fields.
-Reconnected D1101 pin 2 from Net-(BZ1-+) to Net-(BZ3101-+).
-Add net /Bottom_Zone/Surchauffe_Brake_Rouge.
-Reconnected D1101 pin 1 from /Bottom_Zone/D147.1K to /Bottom_Zone/Surchauffe_Brake_Rouge.
-Updated D1101 unit metadata.
-Added D1101 'Do not place' fabrication attribute.
-Changed D49 reference designator to D1324.
-Changed D1324 value from RGB 5mm to RGB 5mm CA.
-Updated D1324 fields.
-Add net /Center_Zone/Facade_Brake_B.
-Reconnected D1324 pin 3 from /Center_Zone/D49.3_GK to /Center_Zone/Facade_Brake_B.
-Reconnected D1324 pin 2 from /Center_Zone/D49.2_RK to /Center_Zone/V_Ref.
-Add net /Center_Zone/Facade_Brake_R.
-Reconnected D1324 pin 1 from /Center_Zone/V_Ref to /Center_Zone/Facade_Brake_R.
-Add net /Center_Zone/Facade_Brake_G.
-Reconnected D1324 pin 4 from /Center_Zone/D49.4_BK to /Center_Zone/Facade_Brake_G.
-Updated D1324 unit metadata.
-Changed D73 reference designator to D1724.
-Changed D1724 value from RGB 5mm to RGB 5mm CA.
-Updated D1724 fields.
-Add net /Center_Zone/Facade_Left_B.
-Reconnected D1724 pin 3 from /Center_Zone/D73.3_GK to /Center_Zone/Facade_Left_B.
-Add net /Center_Zone/Facade_Left_R.
-Reconnected D1724 pin 1 from /Center_Zone/V_Ref to /Center_Zone/Facade_Left_R.
-Reconnected D1724 pin 2 from /Center_Zone/D73.2_RK to /Center_Zone/V_Ref.
-Add net /Center_Zone/Facade_Left_G.
-Reconnected D1724 pin 4 from /Center_Zone/D73.4_BK to /Center_Zone/Facade_Left_G.
-Updated D1724 unit metadata.
-Changed D97 reference designator to D2124.
-Changed D2124 value from RGB 5mm to RGB 5mm CA.
-Updated D2124 fields.
-Reconnected D2124 pin 2 from /Center_Zone/D97.2_RK to /Center_Zone/V_Ref.
-Add net /Center_Zone/Facade_Right_R.
-Reconnected D2124 pin 1 from /Center_Zone/V_Ref to /Center_Zone/Facade_Right_R.
-Add net /Center_Zone/Facade_Right_B.
-Reconnected D2124 pin 3 from /Center_Zone/D97.3_GK to /Center_Zone/Facade_Right_B.
-Add net /Center_Zone/Facade_Right_G.
-Reconnected D2124 pin 4 from /Center_Zone/D97.4_BK to /Center_Zone/Facade_Right_G.
-Updated D2124 unit metadata.
-Changed D121 reference designator to D2524.
-Changed D2524 value from RGB 5mm to RGB 5mm CA.
-Updated D2524 fields.
-Reconnected D2524 pin 2 from /Center_Zone/D121.2_RK to /Center_Zone/V_Ref.
-Add net /Center_Zone/Facade_Backup_G.
-Reconnected D2524 pin 4 from /Center_Zone/D121.4_BK to /Center_Zone/Facade_Backup_G.
-Add net /Center_Zone/Facade_Backup_R.
-Reconnected D2524 pin 1 from /Center_Zone/V_Ref to /Center_Zone/Facade_Backup_R.
-Add net /Center_Zone/Facade_Backup_B.
-Reconnected D2524 pin 3 from /Center_Zone/D121.3_GK to /Center_Zone/Facade_Backup_B.
-Updated D2524 unit metadata.
-Changed LED1 reference designator to D2701.
-Changed D2701 value from Ambre 5mm to RGB 5mm CA (ambre).
-Updated D2701 fields.
-Add net /Bottom_Zone/Surchauffe_Aux_Rouge.
-Reconnected D2701 pin 1 from /Bottom_Zone/LED1.1K to /Bottom_Zone/Surchauffe_Aux_Rouge.
-Reconnected D2701 pin 2 from Net-(BZ1-+) to Net-(BZ3101-+).
-Updated D2701 unit metadata.
-Added D2701 'Do not place' fabrication attribute.
-Changed D145 reference designator to D2924.
-Changed D2924 value from RGB 5mm to RGB 5mm CA.
-Updated D2924 fields.
-Add net /Center_Zone/Facade_Aux_G.
-Reconnected D2924 pin 4 from /Center_Zone/D145.4_BK to /Center_Zone/Facade_Aux_G.
-Add net /Center_Zone/Facade_Aux_B.
-Reconnected D2924 pin 3 from /Center_Zone/D145.3_GK to /Center_Zone/Facade_Aux_B.
-Reconnected D2924 pin 2 from /Center_Zone/D145.2_RK to /Center_Zone/V_Ref.
-Add net /Center_Zone/Facade_Aux_R.
-Reconnected D2924 pin 1 from /Center_Zone/V_Ref to /Center_Zone/Facade_Aux_R.
-Updated D2924 unit metadata.
-Changed D154 reference designator to D3101.
-Changed D3101 value from Rouge 5mm to RGB 5mm CA (rouge).
-Updated D3101 fields.
-Reconnected D3101 pin 2 from Net-(BZ1-+) to Net-(BZ3101-+).
-Add net /Bottom_Zone/Facade_DEL_Surtension.
-Reconnected D3101 pin 1 from /Bottom_Zone/D154.1K to /Bottom_Zone/Facade_DEL_Surtension.
-Updated D3101 unit metadata.
-Added D3101 'Do not place' fabrication attribute.
-Changed D155 reference designator to D3102.
-Changed D3102 value from Rouge 5mm to RGB 5mm CA (rouge).
-Updated D3102 fields.
-Add net /Bottom_Zone/Facade_DEL_Court_Bus.
-Reconnected D3102 pin 1 from /Bottom_Zone/D155.1K to /Bottom_Zone/Facade_DEL_Court_Bus.
-Reconnected D3102 pin 2 from Net-(BZ1-+) to Net-(BZ3101-+).
-Updated D3102 unit metadata.
-Added D3102 'Do not place' fabrication attribute.
-Changed D156 reference designator to D3103.
-Changed D3103 value from Rouge 5mm to RGB 5mm CA (rouge).
-Updated D3103 fields.
-Add net /Bottom_Zone/Facade_DEL_Incoherence.
-Reconnected D3103 pin 1 from /Bottom_Zone/D156.1K to /Bottom_Zone/Facade_DEL_Incoherence.
-Reconnected D3103 pin 2 from Net-(BZ1-+) to Net-(BZ3101-+).
-Updated D3103 unit metadata.
-Added D3103 'Do not place' fabrication attribute.
-Changed D158 reference designator to D3104.
-Changed D3104 value from Rouge 5mm to RGB 5mm CA (rouge).
-Updated D3104 fields.
-Reconnected D3104 pin 2 from Net-(BZ1-+) to Net-(BZ3101-+).
-Add net /Bottom_Zone/Facade_DEL_Masse.
-Reconnected D3104 pin 1 from /Bottom_Zone/D158.1K to /Bottom_Zone/Facade_DEL_Masse.
-Updated D3104 unit metadata.
-Added D3104 'Do not place' fabrication attribute.
-Changed J9 reference designator to J3201.
-Changed J3201 value from Conn_02x13_Odd_Even to IDC 2x13.
-Updated J3201 fields.
-Add net /Top_Zone/Facade_VM_Mesure.
-Reconnected J3201 pin 2 from /Top_Zone/J27.5 to /Top_Zone/Facade_VM_Mesure.
-Add net /Top_Zone/Facade_VM_Sel_Trailer_Aux.
-Reconnected J3201 pin 12 from /Top_Zone/J27.3 to /Top_Zone/Facade_VM_Sel_Trailer_Aux.
-Add net /Top_Zone/Facade_VM_Sel_Vehic_Backup.
-Reconnected J3201 pin 9 from /Top_Zone/J26.6 to /Top_Zone/Facade_VM_Sel_Vehic_Backup.
-Reconnected J3201 pin 22 from /Top_Zone/D25.16 to /Top_Zone/Facade_Jauge_6.
-Add net /Top_Zone/Facade_VM_Sel_Vehic_Right.
-Reconnected J3201 pin 8 from /Top_Zone/J26.5 to /Top_Zone/Facade_VM_Sel_Vehic_Right.
-Reconnected J3201 pin 18 from /Top_Zone/D25.12 to /Top_Zone/Facade_Jauge_2.
-Add net /Top_Zone/Mode_Trailer.
-Reconnected J3201 pin 14 from /Top_Zone/J28.2 to /Top_Zone/Mode_Trailer.
-Add net /Top_Zone/Facade_VM_Sel_Trailer_Pince.
-Reconnected J3201 pin 13 from /Top_Zone/J27.4 to /Top_Zone/Facade_VM_Sel_Trailer_Pince.
-Reconnected J3201 pin 26 from /Top_Zone/D25.20 to /Top_Zone/Facade_Jauge_10.
-Add net /Top_Zone/Facade_VM_Sel_Vehic_Brake.
-Reconnected J3201 pin 6 from /Top_Zone/J26.3 to /Top_Zone/Facade_VM_Sel_Vehic_Brake.
-Reconnected J3201 pin 24 from /Top_Zone/D25.18 to /Top_Zone/Facade_Jauge_8.
-Add net /Top_Zone/Facade_VM_Sel_Vehic_Aux.
-Reconnected J3201 pin 10 from /Top_Zone/J27.1 to /Top_Zone/Facade_VM_Sel_Vehic_Aux.
-Add net /Top_Zone/V_Ref.
-Reconnected J3201 pin 15 from /Top_Zone/J28.3 to /Top_Zone/V_Ref.
-Reconnected J3201 pin 23 from /Top_Zone/D25.17 to /Top_Zone/Facade_Jauge_7.
-Reconnected J3201 pin 21 from /Top_Zone/D25.15 to /Top_Zone/Facade_Jauge_5.
-Add net /Top_Zone/Facade_VM_Sel_Batt.
-Reconnected J3201 pin 4 from /Top_Zone/J26.1 to /Top_Zone/Facade_VM_Sel_Batt.
-Reconnected J3201 pin 20 from /Top_Zone/D25.14 to /Top_Zone/Facade_Jauge_4.
-Reconnected J3201 pin 25 from /Top_Zone/D25.19 to /Top_Zone/Facade_Jauge_9.
-Reconnected J3201 pin 16 from /Top_Zone/VLed_Jauge to /Top_Zone/Facade_VLed_Jauge.
-Reconnected J3201 pin 19 from /Top_Zone/D25.13 to /Top_Zone/Facade_Jauge_3.
-Reconnected J3201 pin 17 from /Top_Zone/D25.11 to /Top_Zone/Facade_Jauge_1.
-Add net /Top_Zone/Facade_VM_Sel_Vehic_Tail.
-Reconnected J3201 pin 5 from /Top_Zone/J26.2 to /Top_Zone/Facade_VM_Sel_Vehic_Tail.
-Add net /Top_Zone/Facade_VM_Sel_Vehic_Pince.
-Reconnected J3201 pin 11 from /Top_Zone/J27.2 to /Top_Zone/Facade_VM_Sel_Vehic_Pince.
-Add net /Top_Zone/Facade_VM_Sel_Vehic_Left.
-Reconnected J3201 pin 7 from /Top_Zone/J26.4 to /Top_Zone/Facade_VM_Sel_Vehic_Left.
-Changed J7 reference designator to J3202.
-Changed J3202 value from Conn_02x07_Odd_Even to IDC 2x07.
-Updated J3202 fields.
-Reconnected J3202 pin 7 from /Bottom_Zone/D152.1K to /Bottom_Zone/Facade_DEL_Inversion.
-Reconnected J3202 pin 2 from Net-(BZ1-+) to Net-(BZ3101-+).
-Reconnected J3202 pin 13 from /Bottom_Zone/LED2.1A to /Bottom_Zone/Facade_DEL_Batt_Ext.
-Reconnected J3202 pin 4 from /Bottom_Zone/D155.1K to /Bottom_Zone/Facade_DEL_Court_Bus.
-Reconnected J3202 pin 5 from /Bottom_Zone/D156.1K to /Bottom_Zone/Facade_DEL_Incoherence.
-Add net /Bottom_Zone/Facade_DEL_Surchauffe_Aux.
-Reconnected J3202 pin 12 from /Bottom_Zone/LED1.1K to /Bottom_Zone/Facade_DEL_Surchauffe_Aux.
-Reconnected J3202 pin 3 from /Bottom_Zone/D154.1K to /Bottom_Zone/Facade_DEL_Surtension.
-Add net /Bottom_Zone/Facade_DEL_Surchauffe_Brake.
-Reconnected J3202 pin 11 from /Bottom_Zone/D147.1K to /Bottom_Zone/Facade_DEL_Surchauffe_Brake.
-Reconnected J3202 pin 6 from /Bottom_Zone/D158.1K to /Bottom_Zone/Facade_DEL_Masse.
-Reconnected J3202 pin 9 from /Bottom_Zone/BZ1.2 to /Bottom_Zone/Facade_Buzzer.
-Changed J8 reference designator to J3203.
-Changed J3203 value from Conn_02x17_Odd_Even to IDC 2x17.
-Updated J3203 fields.
-Reconnected J3203 pin 29 from /Center_Zone/D145.3_GK to /Center_Zone/Facade_Aux_G.
-Reconnected J3203 pin 14 from /Center_Zone/D73.3_GK to /Center_Zone/Facade_Left_G.
-Reconnected J3203 pin 8 from /Center_Zone/D49.2_RK to /Center_Zone/Facade_Brake_R.
-Reconnected J3203 pin 15 from /Center_Zone/D73.4_BK to /Center_Zone/Facade_Left_B.
-Add net /Center_Zone/Facade_Btn_Right.
-Reconnected J3203 pin 21 from /Center_Zone/J23.2 to /Center_Zone/Facade_Btn_Right.
-Reconnected J3203 pin 19 from /Center_Zone/D97.3_GK to /Center_Zone/Facade_Right_G.
-Reconnected J3203 pin 9 from /Center_Zone/D49.3_GK to /Center_Zone/Facade_Brake_G.
-Add net /Center_Zone/Facade_Btn_Backup.
-Reconnected J3203 pin 26 from /Center_Zone/J24.2 to /Center_Zone/Facade_Btn_Backup.
-Add net /Center_Zone/Facade_Btn_Brake.
-Reconnected J3203 pin 11 from /Center_Zone/J21.2 to /Center_Zone/Facade_Btn_Brake.
-Reconnected J3203 pin 30 from /Center_Zone/D145.4_BK to /Center_Zone/Facade_Aux_B.
-Reconnected J3203 pin 10 from /Center_Zone/D49.4_BK to /Center_Zone/Facade_Brake_B.
-Reconnected J3203 pin 13 from /Center_Zone/D73.2_RK to /Center_Zone/Facade_Left_R.
-Reconnected J3203 pin 23 from /Center_Zone/D121.2_RK to /Center_Zone/Facade_Backup_R.
-Reconnected J3203 pin 4 from /Center_Zone/D26.3_GK to /Center_Zone/Facade_Tail_G.
-Reconnected J3203 pin 28 from /Center_Zone/D145.2_RK to /Center_Zone/Facade_Aux_R.
-Reconnected J3203 pin 24 from /Center_Zone/D121.3_GK to /Center_Zone/Facade_Backup_G.
-Reconnected J3203 pin 3 from /Center_Zone/D26.2_RK to /Center_Zone/Facade_Tail_R.
-Reconnected J3203 pin 18 from /Center_Zone/D97.2_RK to /Center_Zone/Facade_Right_R.
-Add net /Center_Zone/Facade_Btn_Aux.
-Reconnected J3203 pin 31 from /Center_Zone/J25.2 to /Center_Zone/Facade_Btn_Aux.
-Add net /Center_Zone/Facade_Btn_Tail.
-Reconnected J3203 pin 6 from /Center_Zone/J20.2 to /Center_Zone/Facade_Btn_Tail.
-Add net /Center_Zone/Facade_Btn_Left.
-Reconnected J3203 pin 16 from /Center_Zone/J22.2 to /Center_Zone/Facade_Btn_Left.
-Reconnected J3203 pin 20 from /Center_Zone/D97.4_BK to /Center_Zone/Facade_Right_B.
-Reconnected J3203 pin 25 from /Center_Zone/D121.4_BK to /Center_Zone/Facade_Backup_B.
-Reconnected J3203 pin 5 from /Center_Zone/D26.4_BK to /Center_Zone/Facade_Tail_B.
-Changed J28 reference designator to J3301.
-Updated J3301 fields.
-Removed J3301 'exclude from BOM' fabrication attribute.
-Reconnected J3301 pin 2 from /Top_Zone/J28.2 to /Top_Zone/Mode_Trailer.
-Reconnected J3301 pin 3 from /Top_Zone/J28.3 to /Top_Zone/V_Ref.
-Changed J27 reference designator to J3302.
-Updated J3302 fields.
-Removed J3302 'exclude from BOM' fabrication attribute.
-Reconnected J3302 pin 2 from /Top_Zone/J27.2 to /Top_Zone/Facade_VM_Sel_Vehic_Pince.
-Reconnected J3302 pin 1 from /Top_Zone/J27.1 to /Top_Zone/Facade_VM_Sel_Vehic_Aux.
-Reconnected J3302 pin 3 from /Top_Zone/J27.3 to /Top_Zone/Facade_VM_Sel_Trailer_Aux.
-Reconnected J3302 pin 5 from /Top_Zone/J27.5 to /Top_Zone/Facade_VM_Mesure.
-Reconnected J3302 pin 4 from /Top_Zone/J27.4 to /Top_Zone/Facade_VM_Sel_Trailer_Pince.
-Changed J26 reference designator to J3303.
-Updated J3303 fields.
-Removed J3303 'exclude from BOM' fabrication attribute.
-Reconnected J3303 pin 1 from /Top_Zone/J26.1 to /Top_Zone/Facade_VM_Sel_Batt.
-Reconnected J3303 pin 5 from /Top_Zone/J26.5 to /Top_Zone/Facade_VM_Sel_Vehic_Right.
-Reconnected J3303 pin 6 from /Top_Zone/J26.6 to /Top_Zone/Facade_VM_Sel_Vehic_Backup.
-Reconnected J3303 pin 4 from /Top_Zone/J26.4 to /Top_Zone/Facade_VM_Sel_Vehic_Left.
-Reconnected J3303 pin 3 from /Top_Zone/J26.3 to /Top_Zone/Facade_VM_Sel_Vehic_Brake.
-Reconnected J3303 pin 2 from /Top_Zone/J26.2 to /Top_Zone/Facade_VM_Sel_Vehic_Tail.
-Changed J20 reference designator to J3401.
-Updated J3401 fields.
-Removed J3401 'exclude from BOM' fabrication attribute.
-Reconnected J3401 pin 2 from /Center_Zone/J20.2 to /Center_Zone/Facade_Btn_Tail.
-Changed J21 reference designator to J3402.
-Updated J3402 fields.
-Removed J3402 'exclude from BOM' fabrication attribute.
-Reconnected J3402 pin 2 from /Center_Zone/J21.2 to /Center_Zone/Facade_Btn_Brake.
-Changed J22 reference designator to J3403.
-Updated J3403 fields.
-Removed J3403 'exclude from BOM' fabrication attribute.
-Reconnected J3403 pin 2 from /Center_Zone/J22.2 to /Center_Zone/Facade_Btn_Left.
-Changed BZ1 reference designator to BZ3101.
-Changed J23 reference designator to J3404.
-Updated J3404 fields.
-Removed J3404 'exclude from BOM' fabrication attribute.
-Reconnected J3404 pin 2 from /Center_Zone/J23.2 to /Center_Zone/Facade_Btn_Right.
-Changed BZ3101 value from Buzzer to Buzzer 5V.
-Changed J24 reference designator to J3405.
-Updated J3405 fields.
-Removed J3405 'exclude from BOM' fabrication attribute.
-Reconnected J3405 pin 2 from /Center_Zone/J24.2 to /Center_Zone/Facade_Btn_Backup.
-Updated BZ3101 fields.
-Changed J25 reference designator to J3406.
-Updated J3406 fields.
-Removed J3406 'exclude from BOM' fabrication attribute.
-Reconnected J3406 pin 2 from /Center_Zone/J25.2 to /Center_Zone/Facade_Btn_Aux.
-Add net Net-(BZ3101-+).
-Reconnected BZ3101 pin 1 from Net-(BZ1-+) to Net-(BZ3101-+).
-Add net /Bottom_Zone/Facade_Buzzer.
-Reconnected BZ3101 pin 2 from /Bottom_Zone/BZ1.2 to /Bottom_Zone/Facade_Buzzer.
-Changed D25 reference designator to D201.
-Removed unused net /Bottom_Zone/BZ1.2.
-Removed unused net /Bottom_Zone/D147.1K.
-Removed unused net /Bottom_Zone/D152.1K.
-Removed unused net /Bottom_Zone/D154.1K.
-Removed unused net /Bottom_Zone/D155.1K.
-Removed unused net /Bottom_Zone/D156.1K.
-Removed unused net /Bottom_Zone/D158.1K.
-Removed unused net /Bottom_Zone/LED1.1K.
-Removed unused net /Bottom_Zone/LED2.1A.
-Removed unused net /Center_Zone/D121.2_RK.
-Removed unused net /Center_Zone/D121.3_GK.
-Removed unused net /Center_Zone/D121.4_BK.
-Removed unused net /Center_Zone/D145.2_RK.
-Removed unused net /Center_Zone/D145.3_GK.
-Removed unused net /Center_Zone/D145.4_BK.
-Removed unused net /Center_Zone/D26.2_RK.
-Removed unused net /Center_Zone/D26.3_GK.
-Removed unused net /Center_Zone/D26.4_BK.
-Removed unused net /Center_Zone/D49.2_RK.
-Removed unused net /Center_Zone/D49.3_GK.
-Removed unused net /Center_Zone/D49.4_BK.
-Removed unused net /Center_Zone/D73.2_RK.
-Removed unused net /Center_Zone/D73.3_GK.
-Removed unused net /Center_Zone/D73.4_BK.
-Removed unused net /Center_Zone/D97.2_RK.
-Removed unused net /Center_Zone/D97.3_GK.
-Removed unused net /Center_Zone/D97.4_BK.
-Removed unused net /Center_Zone/J20.2.
-Removed unused net /Center_Zone/J21.2.
-Removed unused net /Center_Zone/J22.2.
-Removed unused net /Center_Zone/J23.2.
-Removed unused net /Center_Zone/J24.2.
-Removed unused net /Center_Zone/J25.2.
-Removed unused net /Top_Zone/D25.11.
-Removed unused net /Top_Zone/D25.12.
-Removed unused net /Top_Zone/D25.13.
-Removed unused net /Top_Zone/D25.14.
-Removed unused net /Top_Zone/D25.15.
-Removed unused net /Top_Zone/D25.16.
-Removed unused net /Top_Zone/D25.17.
-Removed unused net /Top_Zone/D25.18.
-Removed unused net /Top_Zone/D25.19.
-Removed unused net /Top_Zone/D25.20.
-Removed unused net /Top_Zone/J26.1.
-Removed unused net /Top_Zone/J26.2.
-Removed unused net /Top_Zone/J26.3.
-Removed unused net /Top_Zone/J26.4.
-Removed unused net /Top_Zone/J26.5.
-Removed unused net /Top_Zone/J26.6.
-Removed unused net /Top_Zone/J27.1.
-Removed unused net /Top_Zone/J27.2.
-Removed unused net /Top_Zone/J27.3.
-Removed unused net /Top_Zone/J27.4.
-Removed unused net /Top_Zone/J27.5.
-Removed unused net /Top_Zone/J28.2.
-Removed unused net /Top_Zone/J28.3.
-Removed unused net /Top_Zone/VLed_Jauge.
-Removed unused net Net-(BZ1-+).
-Error: Cannot update D3103 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot update D3104 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot update D301 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot update D3101 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot add R3501 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' not found).
-Error: Cannot update D1101 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot add R3502 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' not found).
-Error: Cannot update D2701 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot add R3503 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' not found).
-Error: Cannot update D3102 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot add R3504 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' not found).
-Error: Cannot update D203 (footprint 'LED_THT:LED_D5.0mm-4_RGB' not found).
-Error: Cannot add R3505 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' not found).
-Error: D203 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D203 pad 4 not found in LED_THT:LED_D5.0mm.
-Error: D301 pad 4 not found in LED_THT:LED_D5.0mm.
-Error: D301 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D1101 pad 4 not found in LED_THT:LED_D5.0mm.
-Error: D1101 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D2701 pad 4 not found in LED_THT:LED_D5.0mm.
-Error: D2701 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D3101 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D3101 pad 4 not found in LED_THT:LED_D5.0mm.
-Error: D3102 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D3102 pad 4 not found in LED_THT:LED_D5.0mm.
-Error: D3103 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D3103 pad 4 not found in LED_THT:LED_D5.0mm.
-Error: D3104 pad 3 not found in LED_THT:LED_D5.0mm.
-Error: D3104 pad 4 not found in LED_THT:LED_D5.0mm.
+Info: Processing symbol 'U3301:Package_DIP:DIP-14_W7.62mm_Socket'.
+Info: Processing symbol 'U3302:Package_DIP:DIP-14_W7.62mm_Socket'.
+Info: Processing symbol 'U3303:Package_DIP:DIP-14_W7.62mm_Socket'.
+Info: Processing symbol 'U3304:Package_TO_SOT_THT:TO-92_Inline_Wide'.
+Updated C3303 fields.
+Updated C3303 sheetname to '/Top_Zone/'.
+Updated C3303 sheetfile to 'Top_Zone.kicad_sch'.
+Connected C3303 pin 1 to /Top_Zone/V_Ref.
+Connected C3303 pin 2 to GND.
+Updated C3303 unit metadata.
+Added C3304 (footprint 'SR205C104KAR:CAPRR254W50L508T317H508').
+Changed REF** reference designator to C3304.
+Changed C3304 value from CAPRR254W50L508T317H508 to 100nF 50V.
+Updated C3304 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/f3ed4876-05f1-4b15-91bd-7b6efb7d459e.
+Updated C3304 fields.
+Updated C3304 sheetname to '/Top_Zone/'.
+Updated C3304 sheetfile to 'Top_Zone.kicad_sch'.
+Connected C3304 pin 1 to /Top_Zone/V_Ref.
+Connected C3304 pin 2 to GND.
+Updated C3304 unit metadata.
+Add net unconnected-(J3201-Pin_22-Pad22).
+Reconnected J3201 pin 22 from /Top_Zone/Facade_Jauge_6 to unconnected-(J3201-Pin_22-Pad22).
+Add net unconnected-(J3201-Pin_18-Pad18).
+Reconnected J3201 pin 18 from /Top_Zone/Facade_Jauge_2 to unconnected-(J3201-Pin_18-Pad18).
+Add net unconnected-(J3201-Pin_26-Pad26).
+Reconnected J3201 pin 26 from /Top_Zone/Facade_Jauge_10 to unconnected-(J3201-Pin_26-Pad26).
+Add net unconnected-(J3201-Pin_24-Pad24).
+Reconnected J3201 pin 24 from /Top_Zone/Facade_Jauge_8 to unconnected-(J3201-Pin_24-Pad24).
+Add net unconnected-(J3201-Pin_23-Pad23).
+Reconnected J3201 pin 23 from /Top_Zone/Facade_Jauge_7 to unconnected-(J3201-Pin_23-Pad23).
+Add net unconnected-(J3201-Pin_21-Pad21).
+Reconnected J3201 pin 21 from /Top_Zone/Facade_Jauge_5 to unconnected-(J3201-Pin_21-Pad21).
+Add net unconnected-(J3201-Pin_20-Pad20).
+Reconnected J3201 pin 20 from /Top_Zone/Facade_Jauge_4 to unconnected-(J3201-Pin_20-Pad20).
+Add net unconnected-(J3201-Pin_25-Pad25).
+Reconnected J3201 pin 25 from /Top_Zone/Facade_Jauge_9 to unconnected-(J3201-Pin_25-Pad25).
+Add net unconnected-(J3201-Pin_19-Pad19).
+Reconnected J3201 pin 19 from /Top_Zone/Facade_Jauge_3 to unconnected-(J3201-Pin_19-Pad19).
+Reconnected J3201 pin 17 from /Top_Zone/Facade_Jauge_1 to /Top_Zone/Facade_Signal_Jauge.
+Added R3301 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3301.
+Changed R3301 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3301 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/ee86e410-6c8c-4cef-9a96-01258daccf04.
+Updated R3301 fields.
+Updated R3301 sheetname to '/Top_Zone/'.
+Updated R3301 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3301 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3301 pin 1 to /Top_Zone/V_Ref.
+Add net /Top_Zone/Jauge_Ref.
+Connected R3301 pin 2 to /Top_Zone/Jauge_Ref.
+Updated R3301 unit metadata.
+Added R3302 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3302.
+Changed R3302 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 196Ω.
+Updated R3302 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/9a81274b-84d4-47bc-827a-3d13203a0724.
+Updated R3302 fields.
+Updated R3302 sheetname to '/Top_Zone/'.
+Updated R3302 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3302 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net /Top_Zone/Jauge_Seuil_10.
+Connected R3302 pin 2 to /Top_Zone/Jauge_Seuil_10.
+Connected R3302 pin 1 to /Top_Zone/Jauge_Ref.
+Updated R3302 unit metadata.
+Added R3303 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3303.
+Changed R3303 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3303 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/18c49bf7-5217-48c9-86eb-9c0d2ac66aba.
+Updated R3303 fields.
+Updated R3303 sheetname to '/Top_Zone/'.
+Updated R3303 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3303 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net /Top_Zone/Jauge_Seuil_9.
+Connected R3303 pin 2 to /Top_Zone/Jauge_Seuil_9.
+Connected R3303 pin 1 to /Top_Zone/Jauge_Seuil_10.
+Updated R3303 unit metadata.
+Added R3304 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3304.
+Changed R3304 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3304 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/79cf926d-9274-403b-abc7-6f968eec7c64.
+Updated R3304 fields.
+Updated R3304 sheetname to '/Top_Zone/'.
+Updated R3304 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3304 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net /Top_Zone/Jauge_Seuil_8.
+Connected R3304 pin 2 to /Top_Zone/Jauge_Seuil_8.
+Connected R3304 pin 1 to /Top_Zone/Jauge_Seuil_9.
+Updated R3304 unit metadata.
+Added R3305 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3305.
+Changed R3305 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3305 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/b399cf8f-6400-4018-8a65-88fe78814dfc.
+Updated R3305 fields.
+Updated R3305 sheetname to '/Top_Zone/'.
+Updated R3305 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3305 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3305 pin 1 to /Top_Zone/Jauge_Seuil_8.
+Add net /Top_Zone/Jauge_Seuil_7.
+Connected R3305 pin 2 to /Top_Zone/Jauge_Seuil_7.
+Updated R3305 unit metadata.
+Added R3306 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3306.
+Changed R3306 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3306 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/8912a4ba-f1ce-47a8-b2ea-70a1be2d30b1.
+Updated R3306 fields.
+Updated R3306 sheetname to '/Top_Zone/'.
+Updated R3306 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3306 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net /Top_Zone/Jauge_Seuil_6.
+Connected R3306 pin 2 to /Top_Zone/Jauge_Seuil_6.
+Connected R3306 pin 1 to /Top_Zone/Jauge_Seuil_7.
+Updated R3306 unit metadata.
+Added R3307 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3307.
+Changed R3307 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3307 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/78caa2c4-6244-48f9-9794-94808a727f1b.
+Updated R3307 fields.
+Updated R3307 sheetname to '/Top_Zone/'.
+Updated R3307 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3307 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3307 pin 1 to /Top_Zone/Jauge_Seuil_6.
+Add net /Top_Zone/Jauge_Seuil_5.
+Connected R3307 pin 2 to /Top_Zone/Jauge_Seuil_5.
+Updated R3307 unit metadata.
+Added R3308 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3308.
+Changed R3308 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3308 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/a690ee0f-0752-4c94-89be-9153430eac49.
+Updated R3308 fields.
+Updated R3308 sheetname to '/Top_Zone/'.
+Updated R3308 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3308 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net /Top_Zone/Jauge_Seuil_4.
+Connected R3308 pin 2 to /Top_Zone/Jauge_Seuil_4.
+Connected R3308 pin 1 to /Top_Zone/Jauge_Seuil_5.
+Updated R3308 unit metadata.
+Added R3309 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3309.
+Changed R3309 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3309 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/6250795a-ab12-48b8-8c0c-65f8026323c5.
+Updated R3309 fields.
+Updated R3309 sheetname to '/Top_Zone/'.
+Updated R3309 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3309 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3309 pin 1 to /Top_Zone/Jauge_Seuil_4.
+Add net /Top_Zone/Jauge_Seuil_3.
+Connected R3309 pin 2 to /Top_Zone/Jauge_Seuil_3.
+Updated R3309 unit metadata.
+Added R3310 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3310.
+Changed R3310 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3310 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/8b20c18d-7622-4be0-84b0-2bbedc1c8423.
+Updated R3310 fields.
+Updated R3310 sheetname to '/Top_Zone/'.
+Updated R3310 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3310 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3310 pin 1 to /Top_Zone/Jauge_Seuil_3.
+Add net /Top_Zone/Jauge_Seuil_2.
+Connected R3310 pin 2 to /Top_Zone/Jauge_Seuil_2.
+Updated R3310 unit metadata.
+Added R3311 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3311.
+Changed R3311 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 66.5Ω.
+Updated R3311 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/ca6ec691-dae5-455d-afc6-c320c3271067.
+Updated R3311 fields.
+Updated R3311 sheetname to '/Top_Zone/'.
+Updated R3311 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3311 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3311 pin 1 to /Top_Zone/Jauge_Seuil_2.
+Add net /Top_Zone/Jauge_Seuil_1.
+Connected R3311 pin 2 to /Top_Zone/Jauge_Seuil_1.
+Updated R3311 unit metadata.
+Added R3312 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3312.
+Changed R3312 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1.69kΩ.
+Updated R3312 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/a9515bbf-a3e8-4f1e-947d-4be75e2f0a1b.
+Updated R3312 fields.
+Updated R3312 sheetname to '/Top_Zone/'.
+Updated R3312 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3312 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3312 pin 1 to /Top_Zone/Jauge_Seuil_1.
+Connected R3312 pin 2 to GND.
+Updated R3312 unit metadata.
+Added R3313 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3313.
+Changed R3313 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3313 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/a1bce82f-71c4-4aeb-91a8-601e5a78bc6e.
+Updated R3313 fields.
+Updated R3313 sheetname to '/Top_Zone/'.
+Updated R3313 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3313 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3313 pin 1 to /Top_Zone/Jauge_Seuil_1.
+Add net Net-(R3313-Pad2).
+Connected R3313 pin 2 to Net-(R3313-Pad2).
+Updated R3313 unit metadata.
+Added R3314 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3314.
+Changed R3314 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3314 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/43d2519d-f6f3-47bb-ae73-bc181653db98.
+Updated R3314 fields.
+Updated R3314 sheetname to '/Top_Zone/'.
+Updated R3314 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3314 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3314 pin 1 to /Top_Zone/Jauge_Seuil_2.
+Add net Net-(R3314-Pad2).
+Connected R3314 pin 2 to Net-(R3314-Pad2).
+Updated R3314 unit metadata.
+Added R3315 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3315.
+Changed R3315 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3315 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/0accd0a3-5bed-429f-96ad-37ce37b95521.
+Updated R3315 fields.
+Updated R3315 sheetname to '/Top_Zone/'.
+Updated R3315 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3315 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net Net-(R3315-Pad2).
+Connected R3315 pin 2 to Net-(R3315-Pad2).
+Connected R3315 pin 1 to /Top_Zone/Jauge_Seuil_3.
+Updated R3315 unit metadata.
+Added R3316 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3316.
+Changed R3316 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3316 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/c554ee26-0c7a-4949-a1b6-2d90d4d7dfac.
+Updated R3316 fields.
+Updated R3316 sheetname to '/Top_Zone/'.
+Updated R3316 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3316 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3316 pin 1 to /Top_Zone/Jauge_Seuil_4.
+Add net Net-(R3316-Pad2).
+Connected R3316 pin 2 to Net-(R3316-Pad2).
+Updated R3316 unit metadata.
+Added C3301 (footprint 'FG24X7R1H225KRT06:CAPRB500W50L450T300H550').
+Added R3317 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3317.
+Changed R3317 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3317 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/25b5ee69-79f2-4e59-94b5-c1135d9c8c66.
+Updated R3317 fields.
+Updated R3317 sheetname to '/Top_Zone/'.
+Updated R3317 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3317 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3317 pin 1 to /Top_Zone/Jauge_Seuil_5.
+Add net Net-(R3317-Pad2).
+Connected R3317 pin 2 to Net-(R3317-Pad2).
+Updated R3317 unit metadata.
+Changed REF** reference designator to C3301.
+Added R3318 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3318.
+Changed R3318 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3318 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/2bae0404-f0f0-4159-9bbc-e3c5bea973da.
+Updated R3318 fields.
+Updated R3318 sheetname to '/Top_Zone/'.
+Updated R3318 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3318 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3318 pin 1 to /Top_Zone/Jauge_Seuil_6.
+Add net Net-(R3318-Pad2).
+Connected R3318 pin 2 to Net-(R3318-Pad2).
+Updated R3318 unit metadata.
+Changed C3301 value from CAPRB500W50L450T300H550 to 2.2µF 50V.
+Added R3319 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3319.
+Changed R3319 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3319 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/1da8add2-3995-4323-b99e-3ef64b9feae5.
+Updated R3319 fields.
+Updated R3319 sheetname to '/Top_Zone/'.
+Updated R3319 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3319 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net Net-(R3319-Pad2).
+Connected R3319 pin 2 to Net-(R3319-Pad2).
+Connected R3319 pin 1 to /Top_Zone/Jauge_Seuil_7.
+Updated R3319 unit metadata.
+Updated C3301 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/e2574936-2aee-4ca8-90db-ceb20f6767fb.
+Added R3320 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3320.
+Changed R3320 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3320 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/442322a9-1861-4758-bdc8-904c3333c76d.
+Updated R3320 fields.
+Updated R3320 sheetname to '/Top_Zone/'.
+Updated R3320 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3320 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3320 pin 1 to /Top_Zone/Jauge_Seuil_8.
+Add net Net-(R3320-Pad2).
+Connected R3320 pin 2 to Net-(R3320-Pad2).
+Updated R3320 unit metadata.
+Updated C3301 fields.
+Added R3321 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3321.
+Changed R3321 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3321 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/7586384a-e6a8-4857-a35c-014a849957cc.
+Updated R3321 fields.
+Updated R3321 sheetname to '/Top_Zone/'.
+Updated R3321 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3321 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3321 pin 1 to /Top_Zone/Jauge_Seuil_9.
+Add net Net-(R3321-Pad2).
+Connected R3321 pin 2 to Net-(R3321-Pad2).
+Updated R3321 unit metadata.
+Updated C3301 sheetname to '/Top_Zone/'.
+Added R3322 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3322.
+Changed R3322 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1MΩ.
+Updated R3322 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/0cf17173-d6c7-46fd-8d75-69bd2655501f.
+Updated R3322 fields.
+Updated R3322 sheetname to '/Top_Zone/'.
+Updated R3322 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3322 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Add net Net-(R3322-Pad2).
+Connected R3322 pin 2 to Net-(R3322-Pad2).
+Connected R3322 pin 1 to /Top_Zone/Jauge_Seuil_10.
+Updated R3322 unit metadata.
+Updated C3301 sheetfile to 'Top_Zone.kicad_sch'.
+Added R3323 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3323.
+Changed R3323 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3323 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/12836e4b-ca51-4e59-a33c-dfb4682df435.
+Updated R3323 fields.
+Updated R3323 sheetname to '/Top_Zone/'.
+Updated R3323 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3323 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3323 pin 2 to /Top_Zone/Facade_Jauge_1.
+Connected R3323 pin 1 to Net-(R3313-Pad2).
+Updated R3323 unit metadata.
+Add net /Top_Zone/Facade_Signal_Jauge.
+Added R3324 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3324.
+Changed R3324 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3324 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/e82475b0-90f8-4a34-8895-8c619f9bc9e5.
+Updated R3324 fields.
+Updated R3324 sheetname to '/Top_Zone/'.
+Updated R3324 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3324 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3324 pin 1 to Net-(R3314-Pad2).
+Connected R3324 pin 2 to /Top_Zone/Facade_Jauge_2.
+Updated R3324 unit metadata.
+Connected C3301 pin 1 to /Top_Zone/Facade_Signal_Jauge.
+Added R3325 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3325.
+Changed R3325 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3325 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/5ba97310-8529-47e0-88e8-01b606d4ef6c.
+Updated R3325 fields.
+Updated R3325 sheetname to '/Top_Zone/'.
+Updated R3325 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3325 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3325 pin 2 to /Top_Zone/Facade_Jauge_3.
+Connected R3325 pin 1 to Net-(R3315-Pad2).
+Updated R3325 unit metadata.
+Connected C3301 pin 2 to GND.
+Added R3326 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3326.
+Changed R3326 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3326 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/b24c9e6b-3c6c-420f-9fcd-ae6365e38cf9.
+Updated R3326 fields.
+Updated R3326 sheetname to '/Top_Zone/'.
+Updated R3326 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3326 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3326 pin 2 to /Top_Zone/Facade_Jauge_4.
+Connected R3326 pin 1 to Net-(R3316-Pad2).
+Updated R3326 unit metadata.
+Updated C3301 unit metadata.
+Added R3327 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3327.
+Changed R3327 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3327 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/d58b7af3-6209-4058-9b8d-0cb78593ef42.
+Updated R3327 fields.
+Updated R3327 sheetname to '/Top_Zone/'.
+Updated R3327 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3327 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3327 pin 1 to Net-(R3317-Pad2).
+Connected R3327 pin 2 to /Top_Zone/Facade_Jauge_5.
+Updated R3327 unit metadata.
+Added C3302 (footprint 'SR205C104KAR:CAPRR254W50L508T317H508').
+Added R3328 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3328.
+Changed R3328 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3328 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/ff1d324a-b64c-4ccb-a698-338b8feb7d8b.
+Updated R3328 fields.
+Updated R3328 sheetname to '/Top_Zone/'.
+Updated R3328 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3328 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3328 pin 2 to /Top_Zone/Facade_Jauge_6.
+Connected R3328 pin 1 to Net-(R3318-Pad2).
+Updated R3328 unit metadata.
+Changed REF** reference designator to C3302.
+Added R3329 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3329.
+Changed R3329 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3329 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/53be7cb3-8cee-4172-9b33-fd66ce27d51f.
+Updated R3329 fields.
+Updated R3329 sheetname to '/Top_Zone/'.
+Updated R3329 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3329 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3329 pin 1 to Net-(R3319-Pad2).
+Connected R3329 pin 2 to /Top_Zone/Facade_Jauge_7.
+Updated R3329 unit metadata.
+Changed C3302 value from CAPRR254W50L508T317H508 to 100nF 50V.
+Added R3330 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3330.
+Changed R3330 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3330 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/d7af52e6-7fd8-403b-98d5-023d22a7aa65.
+Updated R3330 fields.
+Updated R3330 sheetname to '/Top_Zone/'.
+Updated R3330 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3330 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3330 pin 1 to Net-(R3320-Pad2).
+Connected R3330 pin 2 to /Top_Zone/Facade_Jauge_8.
+Updated R3330 unit metadata.
+Updated C3302 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/814a4159-aa3f-414a-a445-e7fb1498e9d2.
+Added R3331 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3331.
+Changed R3331 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3331 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/8a1d33ca-0b5b-4413-ba36-f77f0cd33a5e.
+Updated R3331 fields.
+Updated R3331 sheetname to '/Top_Zone/'.
+Updated R3331 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3331 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3331 pin 1 to Net-(R3321-Pad2).
+Connected R3331 pin 2 to /Top_Zone/Facade_Jauge_9.
+Updated R3331 unit metadata.
+Updated C3302 fields.
+Added R3332 (footprint 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal').
+Changed REF** reference designator to R3332.
+Changed R3332 value from R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal to 1kΩ.
+Updated R3332 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/70fca560-f2f6-47df-90d3-07e6779d219d.
+Updated R3332 fields.
+Updated R3332 sheetname to '/Top_Zone/'.
+Updated R3332 sheetfile to 'Top_Zone.kicad_sch'.
+Updated R3332 footprint filters to 'Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm*'.
+Connected R3332 pin 2 to /Top_Zone/Facade_Jauge_10.
+Connected R3332 pin 1 to Net-(R3322-Pad2).
+Updated R3332 unit metadata.
+Updated C3302 sheetname to '/Top_Zone/'.
+Updated C3302 sheetfile to 'Top_Zone.kicad_sch'.
+Connected C3302 pin 1 to /Top_Zone/V_Ref.
+Connected C3302 pin 2 to GND.
+Updated C3302 unit metadata.
+Added C3303 (footprint 'SR205C104KAR:CAPRR254W50L508T317H508').
+Added U3301 (footprint 'Package_DIP:DIP-14_W7.62mm_Socket').
+Changed REF** reference designator to U3301.
+Changed U3301 value from DIP-14_W7.62mm_Socket to LM2901N.
+Updated U3301 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/de7f1be9-5908-44cb-b40a-6b636a3a2472.
+Updated U3301 fields.
+Updated U3301 sheetname to '/Top_Zone/'.
+Updated U3301 sheetfile to 'Top_Zone.kicad_sch'.
+Updated U3301 footprint filters to 'SOIC*3.9x8.7mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm*'.
+Connected U3301 pin 14 to Net-(R3316-Pad2).
+Connected U3301 pin 1 to Net-(R3314-Pad2).
+Connected U3301 pin 2 to Net-(R3313-Pad2).
+Connected U3301 pin 11 to /Top_Zone/Jauge_Seuil_3.
+Connected U3301 pin 13 to Net-(R3315-Pad2).
+Connected U3301 pin 8 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3301 pin 4 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3301 pin 9 to /Top_Zone/Jauge_Seuil_4.
+Connected U3301 pin 10 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3301 pin 3 to /Top_Zone/V_Ref.
+Connected U3301 pin 6 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3301 pin 12 to GND.
+Connected U3301 pin 7 to /Top_Zone/Jauge_Seuil_2.
+Connected U3301 pin 5 to /Top_Zone/Jauge_Seuil_1.
+Updated U3301 unit metadata.
+Changed REF** reference designator to C3303.
+Added U3302 (footprint 'Package_DIP:DIP-14_W7.62mm_Socket').
+Changed REF** reference designator to U3302.
+Changed U3302 value from DIP-14_W7.62mm_Socket to LM2901N.
+Updated U3302 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/bc7e91d1-21a9-4d63-b8a7-1f59ee48069d.
+Updated U3302 fields.
+Updated U3302 sheetname to '/Top_Zone/'.
+Updated U3302 sheetfile to 'Top_Zone.kicad_sch'.
+Updated U3302 footprint filters to 'SOIC*3.9x8.7mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm*'.
+Connected U3302 pin 1 to Net-(R3318-Pad2).
+Connected U3302 pin 8 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3302 pin 11 to /Top_Zone/Jauge_Seuil_7.
+Connected U3302 pin 5 to /Top_Zone/Jauge_Seuil_5.
+Connected U3302 pin 13 to Net-(R3319-Pad2).
+Connected U3302 pin 7 to /Top_Zone/Jauge_Seuil_6.
+Connected U3302 pin 6 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3302 pin 4 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3302 pin 14 to Net-(R3320-Pad2).
+Connected U3302 pin 3 to /Top_Zone/V_Ref.
+Connected U3302 pin 2 to Net-(R3317-Pad2).
+Connected U3302 pin 10 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3302 pin 12 to GND.
+Connected U3302 pin 9 to /Top_Zone/Jauge_Seuil_8.
+Updated U3302 unit metadata.
+Changed C3303 value from CAPRR254W50L508T317H508 to 100nF 50V.
+Added U3303 (footprint 'Package_DIP:DIP-14_W7.62mm_Socket').
+Changed REF** reference designator to U3303.
+Changed U3303 value from DIP-14_W7.62mm_Socket to LM2901N.
+Updated U3303 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/ed05382d-ea9e-4dbc-8cb8-2c47bb3be8cc.
+Updated U3303 fields.
+Updated U3303 sheetname to '/Top_Zone/'.
+Updated U3303 sheetfile to 'Top_Zone.kicad_sch'.
+Updated U3303 footprint filters to 'SOIC*3.9x8.7mm*P1.27mm* TSSOP*4.4x5mm*P0.65mm*'.
+Connected U3303 pin 3 to /Top_Zone/V_Ref.
+Connected U3303 pin 9 to GND.
+Connected U3303 pin 1 to Net-(R3322-Pad2).
+Connected U3303 pin 5 to /Top_Zone/Jauge_Seuil_9.
+Connected U3303 pin 2 to Net-(R3321-Pad2).
+Add net unconnected-(U3303-Pad13).
+Connected U3303 pin 13 to unconnected-(U3303-Pad13).
+Add net unconnected-(U3303-Pad14).
+Connected U3303 pin 14 to unconnected-(U3303-Pad14).
+Connected U3303 pin 8 to /Top_Zone/Jauge_Ref.
+Connected U3303 pin 4 to /Top_Zone/Facade_Signal_Jauge.
+Connected U3303 pin 10 to /Top_Zone/Jauge_Ref.
+Connected U3303 pin 11 to GND.
+Connected U3303 pin 7 to /Top_Zone/Jauge_Seuil_10.
+Connected U3303 pin 12 to GND.
+Connected U3303 pin 6 to /Top_Zone/Facade_Signal_Jauge.
+Updated U3303 unit metadata.
+Updated C3303 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/58bdf45d-7bd5-4c9a-87a4-670bc8440b12.
+Added U3304 (footprint 'Package_TO_SOT_THT:TO-92_Inline_Wide').
+Changed REF** reference designator to U3304.
+Changed U3304 value from TO-92_Inline_Wide to TL431AILP.
+Updated U3304 symbol association from  to /4f2414e1-a7cd-42f9-b8b3-08fad12baea6/c894a89b-6b7c-4180-81a3-626a4f6528c5.
+Updated U3304 fields.
+Updated U3304 sheetname to '/Top_Zone/'.
+Updated U3304 sheetfile to 'Top_Zone.kicad_sch'.
+Connected U3304 pin 1 to /Top_Zone/Jauge_Ref.
+Connected U3304 pin 3 to /Top_Zone/Jauge_Ref.
+Connected U3304 pin 2 to GND.
+Updated U3304 unit metadata.
 
 
-Info: Total warnings: 0, errors: 29.
+Info: Total warnings: 0, errors: 0.
