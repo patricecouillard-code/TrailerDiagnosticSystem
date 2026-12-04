@@ -1,4 +1,6 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "OSX10201-GYR1") (type "KiCad") (uri "${KIPRJMOD}/..") (options "") (descr "Empreinte D25 (DIP760W45P254L2550H815Q20B), dossier du projet principal"))
+	(lib (name "SR205C104KAR") (type "KiCad") (uri "${KIPRJMOD}/..") (options "") (descr "100 nF (CAPRR254W50L508T317H508), dossier du projet principal"))
+	(lib (name "FG24X7R1H225KRT06") (type "KiCad") (uri "${KIPRJMOD}/..") (options "") (descr "2,2 µF (CAPRB500W50L450T300H550), dossier du projet principal"))
 )

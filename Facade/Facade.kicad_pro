@@ -577,7 +577,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../Soumission/Gerbers_Facade/",
+      "plot": "../Soumission/Gerbers_Facade_v2",
       "specctra_dsn": "",
       "vrml": ""
     },

@@ -4788,7 +4788,7 @@
 			)
 		)
 	)
-	(global_label "Facade_Jauge_1"
+	(global_label "Facade_Signal_Jauge"
 		(shape input)
 		(at 45.72 128.27 180)
 		(fields_autoplaced yes)
