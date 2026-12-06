@@ -1,4 +1,4 @@
-ERC report (2026-12-04T11:53:11, Encoding UTF8)
+ERC report (2026-12-06T17:14:05, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
@@ -9,7 +9,17 @@ Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /Bottom_Zone/
 
- ** ERC messages: 0  Errors 0  Warnings 0
+***** Sheet /Afficheur Sheet/
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(3.200 in, 4.050 in): Symbol U3601 Pin 21 [BP/GND, Bidirectional, Line]
+    @(3.000 in, 3.500 in): Symbol #FLG01 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(6.550 in, 4.050 in): Symbol U3602 Pin 21 [BP/GND, Bidirectional, Line]
+    @(3.000 in, 3.500 in): Symbol #FLG01 Pin 1 [Power output, Line]
+
+ ** ERC messages: 2  Errors 0  Warnings 2
 
  ** Ignored checks:
     - Global label only appears once in the schematic

@@ -3,4 +3,5 @@
 	(lib (name "OSX10201-GYR1") (type "KiCad") (uri "${KIPRJMOD}/../OSX10201-GYR1.kicad_sym") (options "") (descr "Bargraph D25, lu dans le projet principal"))
 	(lib (name "TrailerDiagSymbols") (type "KiCad") (uri "${KIPRJMOD}/../TrailerDiagSymbols.kicad_sym") (options "") (descr "TL431AILP, SR205C104KAR — lu dans le projet principal"))
 	(lib (name "FG24X7R1H225KRT06") (type "KiCad") (uri "${KIPRJMOD}/../FG24X7R1H225KRT06.kicad_sym") (options "") (descr "2,2 µF — lu dans le projet principal"))
+	(lib (name "3296-1-102lf") (type "KiCad") (uri "${KIPRJMOD}/../3296W-1-102LF.kicad_sym") (options "") (descr "Pots 3296W R3607, R3614 — lu dans le projet principal"))
 )

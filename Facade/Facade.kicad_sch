@@ -102,6 +102,52 @@
 		)
 	)
 	(sheet
+		(at 38.1 231.14)
+		(size 83.82 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ce3e8581-4d76-4e53-b430-9eaec1080e1f")
+		(property "Sheetname" "Afficheur Sheet"
+			(at 38.1 230.4284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Afficheur.kicad_sch"
+			(at 38.1 257.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Facade"
+				(path "/a22adf74-3f4e-45d1-a847-1db98a43facb"
+					(page "36")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 32.766 170.688)
 		(size 375.666 49.53)
 		(exclude_from_sim no)
