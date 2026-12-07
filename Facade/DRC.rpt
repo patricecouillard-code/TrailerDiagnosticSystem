@@ -1,8 +1,17 @@
 ** Drc report for Facade.kicad_pcb **
-** Created on 2026-12-04T18:05:43 **
+** Created on 2026-12-07T13:33:07 **
 ** Report includes: Errors, Warnings, Exclusions **
 
-** Found 0 DRC violations **
+** Found 3 DRC violations **
+[lib_footprint_mismatch]: Footprint 'DIP-40_W15.24mm_Socket' does not match copy in library 'Package_DIP'
+    Local override; warning
+    @(121.9749 mm, 66.3012 mm): Footprint U3601
+[lib_footprint_mismatch]: Footprint 'DIP-40_W15.24mm_Socket' does not match copy in library 'Package_DIP'
+    Local override; warning
+    @(173.9049 mm, 55.5012 mm): Footprint U3602
+[lib_footprint_mismatch]: Footprint 'TRIM_3296W-1-102LF' does not match copy in library '3296W-1-102LF'
+    Local override; warning
+    @(100.5049 mm, 59.5012 mm): Footprint R3607
 
 ** Found 0 unconnected pads **
 
