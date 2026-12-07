@@ -26515,7 +26515,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "50A/75mV"
+		(property "Value" "0.002Ω 50A"
 			(at 187.96 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26548,7 +26548,29 @@
 				)
 			)
 		)
-		(property "Description" "Shunt 50 A / 75 mV fourni avec le module voltmètre / ampèremètre (DROK 50 A ou équivalent), boulonné hors carte, connexions Kelvin"
+		(property "Description" "Shunt de retour Bourns (Riedon) RSA-50-100, 2 mΩ ±0,25 %, 4 bornes (Kelvin R209.2 / .3), 33 A en service, −40 à +60 °C ; boulonné hors carte ; 19,99 A = 40 mV pour l'ampèremètre de la façade (Chantier 18)"
+			(at 190.5 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Fabricant" "Bourns"
+			(at 190.5 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RSA-50-100"
 			(at 190.5 149.86 0)
 			(hide yes)
 			(show_name no)
