@@ -1572,6 +1572,32 @@
 				)
 			)
 		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c32efeca-e76f-46c9-a73e-57b9855b6710")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11SURKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d216cf2-fa26-499f-8fbb-d376600bb3e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "S?39?1*")
 		(path "/ce3e8581-4d76-4e53-b430-9eaec1080e1f/4a931fd5-90b3-4b06-b958-2628dd03d915")
 		(sheetname "/Afficheur Sheet/")
@@ -3451,6 +3477,32 @@
 				)
 			)
 		)
+		(property "Fabricant" "Microchip"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "718bc292-d3e3-489e-a1e7-8c2bfac06bf4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TC7107AIPL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a634050c-389d-4dbf-8114-5ade31d59728")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "DIP*W15.24*")
 		(path "/ce3e8581-4d76-4e53-b430-9eaec1080e1f/26ef87e2-2a69-4211-a5f2-faa6c078c095")
 		(sheetname "/Afficheur Sheet/")
@@ -4075,8 +4127,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "BP/GND_21")
-			(pintype "bidirectional")
+			(pinfunction "GND_21")
+			(pintype "power_in")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -5074,7 +5126,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MKS2C032201B00JSSD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5541,7 +5593,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MKS2C034701C00KSSD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6606,6 +6658,32 @@
 				)
 			)
 		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ffa35a2a-2d34-477e-aadf-bcd4fd89670a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11CGKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c557ec2-631a-49c5-9a55-45892355dd4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "S?39?1*")
 		(path "/ce3e8581-4d76-4e53-b430-9eaec1080e1f/9f7d3925-3498-4bf4-9e5d-5ddb64d4b451")
 		(sheetname "/Afficheur Sheet/")
@@ -7632,6 +7710,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0cb0347-0ce6-458f-8eec-2240aec02332")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11CGKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03269642-66c2-4799-9931-86c3f757dfb1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -9064,6 +9168,32 @@
 				)
 			)
 		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b09b8a5-2ac8-429c-bd9f-6c47a55400e2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11CGKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "245e1bc2-79a8-4b10-a121-1e3ddfc950fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "S?39?1*")
 		(path "/ce3e8581-4d76-4e53-b430-9eaec1080e1f/4bb33e08-d92f-4e89-8cdd-d7203793c403")
 		(sheetname "/Afficheur Sheet/")
@@ -10176,7 +10306,7 @@
 				)
 			)
 		)
-		(attr through_hole exclude_from_bom)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.1 -12.75)
@@ -11095,6 +11225,32 @@
 				)
 			)
 		)
+		(property "Fabricant" "Microchip"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1fd03ed3-5800-400d-871c-ed3e06c96560")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TC7107AIPL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f3f229b-c75b-4b1a-8957-8b03f3f76b45")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "DIP*W15.24*")
 		(path "/ce3e8581-4d76-4e53-b430-9eaec1080e1f/f5b032d3-622e-4724-b0d8-462752f4c143")
 		(sheetname "/Afficheur Sheet/")
@@ -11719,8 +11875,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "BP/GND_21")
-			(pintype "bidirectional")
+			(pinfunction "GND_21")
+			(pintype "power_in")
 			(teardrops
 				(best_length_ratio 0.5)
 				(max_length 1)
@@ -12632,6 +12788,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a48b2bd6-e831-48c5-8fa0-b2924fc68271")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11SURKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68b6360a-f7ef-48b3-9cc1-c3d20b27b172")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13661,6 +13843,32 @@
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "96a80509-2a97-405b-9548-ce2f941a579b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricant" "Microchip"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd41ae72-653f-4c80-9d5c-13ffdcbf21be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "TC7660EPA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5c4bb7e-fa03-4f0c-84bc-53298178e2e6")
 			(effects
 				(font
 					(size 1 1)
@@ -14701,6 +14909,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0316639c-1ffa-4598-aa86-66027e059df1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11SURKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a74c5ce-2d5a-4ba0-a993-3b180ed868ad")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16412,7 +16646,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MKS2C031001A00KSSD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16640,7 +16874,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MKS2C024701A00KSSD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -19668,6 +19902,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad45c2d9-86b3-48e3-baa2-5d8441563c9d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11SURKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de8210f2-17f0-4e7b-8c51-b5f387260e69")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -23695,7 +23955,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MKS2C041001F00KSSD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -24254,7 +24514,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "MKS2C032201B00JSSD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27502,7 +27762,7 @@
 				)
 			)
 		)
-		(property "Fabricant" ""
+		(property "Fabricant" "KEMET"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27515,7 +27775,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "C315C103K5R5TA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -27993,7 +28253,7 @@
 				)
 			)
 		)
-		(property "Fabricant" ""
+		(property "Fabricant" "KEMET"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -28006,7 +28266,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "C315C101J1G5TA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -29324,6 +29584,32 @@
 				)
 			)
 		)
+		(property "Fabricant" "Kingbright"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "250d6e0a-18c5-4a45-8f14-31f22e518fdd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SA39-11CGKWA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e01872dd-e976-4416-b11f-f16a3568fd1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "S?39?1*")
 		(path "/ce3e8581-4d76-4e53-b430-9eaec1080e1f/70415d3d-b49d-4147-990c-7a250a6544a6")
 		(sheetname "/Afficheur Sheet/")
@@ -30360,7 +30646,7 @@
 				)
 			)
 		)
-		(property "Fabricant" ""
+		(property "Fabricant" "KEMET"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30373,7 +30659,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "C315C103K5R5TA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30612,7 +30898,7 @@
 				)
 			)
 		)
-		(property "Fabricant" ""
+		(property "Fabricant" "KEMET"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -30625,7 +30911,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "C315C101J1G5TA"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
